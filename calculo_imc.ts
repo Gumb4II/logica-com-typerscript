@@ -2,6 +2,9 @@ import readline = require('readline-sync')
 
 console.clear()
 
+let loop:boolean = true
+while(loop)
+
 const nome:string  = readline.question('digite seu nome: ')
 
 const peso:number = Number (readline.question('informe seu peso: '))
@@ -32,3 +35,4 @@ else{
 
 console.log(`ola ${nome} seu imc é de ${ imc.toFixed(2) } e voçê esta ${cc }!`)
 
+const continuar = readline.question('deseja continuar ?')
