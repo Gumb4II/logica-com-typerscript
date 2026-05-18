@@ -5,7 +5,6 @@ console.clear()
 
 let loop:boolean = true
 let preco:number = 0
-let comboslc:string[] = ['pet coca + bomba' , 'pet guarana + bomba','sorvete ', 'cafe com bolo']
 let valores:number [] = []
 
 while(loop){
